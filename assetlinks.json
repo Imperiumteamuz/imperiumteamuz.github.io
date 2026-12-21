@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.imperiumteamuz.twa",
+      "sha256_cert_fingerprints": [
+        "71:28:B6:78:40:C6:CC:94:19:02:96:43:0D:5C:72:20:D4:AF:68:85:92:2E:C8:56:42:EA:25:47:16:CD:B3:4F"
+      ]
+    }
+  }
+]
